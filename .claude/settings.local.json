@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la D:/ui-template/.git 2>&1 | head -5; echo \"---\"; ls D:/ 2>&1 | head -20)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

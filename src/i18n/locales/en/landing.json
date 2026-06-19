@@ -1,0 +1,51 @@
+{
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "stats": "Stats",
+      "contact": "Contact",
+      "login": "Sign in",
+      "getStarted": "Get started"
+    },
+    "tooltips": {
+      "primaryColor": "Change theme color",
+      "language": "Language",
+      "lightMode": "Light mode",
+      "darkMode": "Dark mode"
+    },
+    "hero": {
+      "badge": "NEW",
+      "titleLine1": "Build beautiful UIs,",
+      "titleLine2": "faster than ever.",
+      "subtitle": "A production-ready Vue 3 + TypeScript + PrimeVue template — tuned theme, i18n, and a full icon set.",
+      "explore": "Get started",
+      "demo": "View demo"
+    },
+    "features": {
+      "title": "Everything you need",
+      "subtitle": "A carefully curated toolkit for shipping fast and beautiful UIs.",
+      "fast": { "title": "Fast & Smooth", "desc": "Optimized Vite + Vue 3 — lightning-fast loads and smooth interactions." },
+      "beautiful": { "title": "Beautiful UI", "desc": "PrimeVue components + tuned Aura theme with dark mode support." },
+      "robust": { "title": "Robust", "desc": "End-to-end TypeScript, clean architecture, easy to maintain long-term." },
+      "i18n": { "title": "Multi-language", "desc": "vue-i18n integration ready for global audiences." }
+    },
+    "stats": {
+      "uptime": "Uptime",
+      "latency": "Response",
+      "users": "Users",
+      "rating": "Rating"
+    },
+    "cta": {
+      "title": "Ready to get started?",
+      "subtitle": "Subscribe for updates and new releases.",
+      "emailPlaceholder": "Your email address",
+      "submit": "Subscribe"
+    },
+    "footer": {
+      "copyright": "© {year} UI Template. All rights reserved.",
+      "terms": "Terms",
+      "privacy": "Privacy",
+      "contact": "Contact"
+    }
+  }
+}

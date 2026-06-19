@@ -1,0 +1,51 @@
+{
+  "landing": {
+    "nav": {
+      "features": "Tính năng",
+      "stats": "Số liệu",
+      "contact": "Liên hệ",
+      "login": "Đăng nhập",
+      "getStarted": "Bắt đầu"
+    },
+    "tooltips": {
+      "primaryColor": "Đổi màu chủ đề",
+      "language": "Ngôn ngữ",
+      "lightMode": "Chế độ sáng",
+      "darkMode": "Chế độ tối"
+    },
+    "hero": {
+      "badge": "MỚI",
+      "titleLine1": "Xây giao diện đẹp,",
+      "titleLine2": "nhanh hơn bao giờ hết.",
+      "subtitle": "Một template Vue 3 + TypeScript + PrimeVue sẵn sàng cho production — theme tinh chỉnh, đa ngôn ngữ, và bộ icon đầy đủ.",
+      "explore": "Khám phá ngay",
+      "demo": "Xem demo"
+    },
+    "features": {
+      "title": "Mọi thứ bạn cần",
+      "subtitle": "Bộ công cụ được lựa chọn cẩn thận để phát triển nhanh và đẹp.",
+      "fast": { "title": "Nhanh & Mượt", "desc": "Tối ưu Vite + Vue 3, tải trang chớp nhoáng và trải nghiệm mượt mà." },
+      "beautiful": { "title": "Giao diện đẹp", "desc": "Bộ component PrimeVue + theme Aura tuỳ biến, hỗ trợ dark mode." },
+      "robust": { "title": "Bền vững", "desc": "TypeScript end-to-end, kiến trúc rõ ràng, dễ bảo trì lâu dài." },
+      "i18n": { "title": "Đa ngôn ngữ", "desc": "Tích hợp vue-i18n sẵn sàng cho người dùng toàn cầu." }
+    },
+    "stats": {
+      "uptime": "Uptime",
+      "latency": "Phản hồi",
+      "users": "Người dùng",
+      "rating": "Đánh giá"
+    },
+    "cta": {
+      "title": "Sẵn sàng để bắt đầu?",
+      "subtitle": "Đăng ký nhận thông tin và cập nhật phiên bản mới.",
+      "emailPlaceholder": "Địa chỉ email của bạn",
+      "submit": "Đăng ký"
+    },
+    "footer": {
+      "copyright": "© {year} UI Template. All rights reserved.",
+      "terms": "Điều khoản",
+      "privacy": "Bảo mật",
+      "contact": "Liên hệ"
+    }
+  }
+}

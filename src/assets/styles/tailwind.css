@@ -1,0 +1,9 @@
+@import "tailwindcss" prefix(tw);
+@import "tailwindcss-primeui";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.app-dark, .app-dark *));
+
+html {
+    font-size: 14px;
+}
